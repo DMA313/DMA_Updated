@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DMA 360 Survey</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to bottom, #4e54c8, #8f94fb);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    h1, h2 {
+      margin: 10px 0;
+    }
+    select {
+      padding: 10px;
+      width: 80%;
+      max-width: 400px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: none;
+      background-color: #007BFF;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    select:hover {
+      background-color: #0056b3;
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 14px;
+      color: lightgray;
+    }
+  </style>
+  <script>
+    function navigateToSurvey() {
+      const selectedOption = document.getElementById('name-selector').value;
+      if (selectedOption) {
+        window.location.href = selectedOption;
+      }
+    }
+  </script>
+</head>
+<body>
+  <h1>Welcome to DMA 360 Survey</h1>
+
+  <!-- Dropdown for selecting names -->
+  <div class="survey-options">
+    <h2>Select a Name to Start Survey</h2>
+    <select id="name-selector" onchange="navigateToSurvey()">
+      <option value="" disabled selected>Select a name...</option>
+      <option value="https://forms.gle/TQ7wvqqM1ZzoNFAR9">Eng. Ahmed Nematallah</option>
+      <option value="https://forms.gle/a7o5nAc8tgSuYdpVA">Eng. Mohamed Elfarouk Awad</option>
+      <option value="https://forms.gle/2EzUds1cz5ny9m4J9">Eng. Walid Salaheldin</option>
+      <option value="https://forms.gle/5c36qNyxjs6gHjTj7">Eng. Moataz Amin</option>
+      <option value="https://forms.gle/oGLWwL8VFXuHrE8AA">Eng. Ahmed Elmenshawy</option>
+      <option value="https://forms.gle/RS4bcLrJu3JgDt9j7">Eng. Mohamed Mahmoud Khedr</option>
+      <option value="https://forms.gle/PJ6pnqQHcD2We2Fk6">Eng. Ahmed Fekry</option>
+      <option value="https://forms.gle/EJAt7fNfJfnQUKHB6">Eng. Gamal Bisar</option>
+      <option value="https://forms.gle/ni5Kxyo1yVLH6FD36">Eng. Tamer Mahran</option>
+      <option value="https://forms.gle/dVQRxJS8oPPeXN1G7">Eng. Tarek Assal</option>
+      <option value="https://forms.gle/koKHMp1oeo1JhTLG9">Eng. Khaled Afifi</option>
+      <option value="https://forms.gle/F83TkNX3EeoSdLHy7">Eng. Sameh Anbar</option>
+      <option value="https://forms.gle/W5r6HPFxQ6SqNvya7">Eng. Ahmed Elhamy Akkam</option>
+      <option value="https://forms.gle/RmNXJroKypADN6WG8">Eng. Ahmed Ebied</option>
+      <option value="https://forms.gle/BeW28JU8q8Mc4T2F7">Eng. Sameh Elnagdy</option>
+      <option value="https://forms.gle/KTJBjy754PQoHp166">Eng. Mohamed Mahmoud Salah</option>
+      <option value="https://forms.gle/DVKmWEpY1sRWTSJC9">Eng. Ali Ramadan</option>
+      <option value="https://forms.gle/VxuMtJ3Zs7j1Lwof9">Eng. Tarek Hamdy</option>
+      <option value="https://forms.gle/AJG9uxVkgxQVXrzb8">Eng. Mamdouh Rashdan</option>
+      <option value="https://forms.gle/UQ97Qjnygia3yxBB9">Eng. Maher Othman</option>
+      <option value="https://forms.gle/uZQMcaiFWh8ZdmFT9">Eng. Marwa Agour</option>
+      <option value="https://forms.gle/JAGvgNSLpPn8ie4YA">Eng. Ashraf Hassanien</option>
+      <option value="https://forms.gle/MrUQ5NNPsjuydk2u5">Eng. Alfred Louis</option>
+      <option value="https://forms.gle/tQWS3kRY6jqcCGWr8">Eng. Shady Tawfik</option>
+      <option value="https://forms.gle/18zdJYs2sxRiZz4E7">Eng. Mostafa Kamal Kassem</option>
+
+    </select>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; Dawla 2024 - All Rights Reserved
+  </footer>
+</body>
+</html>
